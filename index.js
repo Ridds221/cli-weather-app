@@ -31,3 +31,4 @@ async function fetchWeather() {
 }
 
 fetchWeather();
+//Test
